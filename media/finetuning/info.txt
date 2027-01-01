@@ -1,0 +1,1 @@
+Put this project's photos and videos in this folder. They show in name order.
